@@ -58,7 +58,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                 viewModel.Foreground = new SolidColorBrush(Color.FromRgb(57, 59, 61));
                 viewModel.IconColor = new SolidColorBrush(Color.FromRgb(57, 59, 61));
                 viewModel.ProgressBarBackground = new SolidColorBrush(Color.FromRgb(189, 190, 190));
-                viewModel.ByfronLogoLocation = new BitmapImage(new Uri("pack://application:,,,/Resources/BootstrapperStyles/ByfronDialog/ByfronLogoLight.jpg"));
+                viewModel.ByfronLogoLocation = new BitmapImage(new Uri("pack://application:,,,/Resources/BootstrapperStyles/ByfronDialog/ByfronLogoLight.webp"));
             }
 
             InitializeComponent();
